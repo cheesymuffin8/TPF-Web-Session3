@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import Composant from "./Composants/Composant";
+import { gsap } from "gsap";
 
 
 export default function App() {
