@@ -1,4 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
+
 *{
   margin: 0px;
   padding: 0px;
+}
+
+.monCompo{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+  border-radius: 2em;
+  padding: 10px;
+  gap: 10px;
+  width: 40em;
+  height: 15em;
+
+  /* font-family:pi */
+  color: black;
+}
+
+
+
+img{
+  max-width: 100px;
+  min-width: 10px;
+
+  max-height: 100px;
+  min-height: 10px;
+}
+
+.imageCache{
+  max-width: 100px;
+  min-width: 10px;
+
+  max-height: 100px;
+  min-height: 10px;
+
+  z-index: -100;
+}
+
+p{
+  font-family: 'Pixelify Sans';
+  font-size: 1em;
+}
+
+h4{
+  font-family: 'Pixelify Sans';
+  font-size: 2em;
 }
