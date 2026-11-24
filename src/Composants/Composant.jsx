@@ -20,7 +20,7 @@ export default function MonComposant(props) {
 
     }
 
-    //animation qui joue quand la souris est hors d'un elementsssdds
+    //animation qui joue quand la souris est hors d'un element
 
     function monExit(){
 
