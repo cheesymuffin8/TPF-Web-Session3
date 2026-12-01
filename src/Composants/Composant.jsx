@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
+import {ScrollTrigger} from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export default function MonComposant(props) {
     
@@ -36,6 +39,24 @@ export default function MonComposant(props) {
         });
     }
 
+  
+    function Scroll() {
+
+        gsap.to(".body",{
+            backgroundColor: "#000000",
+            scrollTrigger: {
+                trigger: ".body",
+                start: "top top",
+                end: "bottom bottom",
+                scrub: true,
+                markers: true
+            }
+        })
+    }
+
+     useEffect(() => {
+        Scroll();
+    }, []); 
 
 
     return (
@@ -44,6 +65,8 @@ export default function MonComposant(props) {
                 <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
             </div>
+
+            
 
             <div className={"description "}> 
                <div> <h4>{props.titre}</h4> </div> 
