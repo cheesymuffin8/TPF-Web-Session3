@@ -24,25 +24,32 @@
 
 
 
+.imageGroup{
+  position: relative;
+  flex: 0 0 175px;
+  width: 175px;
+  height: 175px;
+}
+
 img{
   position: relative;
   top: 0;
   left: 0;
-  max-width: 100px;
+  max-width: 150px;
   min-width: 10px;
 
-  max-height: 100px;
+  max-height: 150px;
   min-height: 10px;
 }
 
 .imageCache{
   position: absolute;
-  top: 75px;
+  top: 0px;
   left:0px;
-  max-width: 100px;
+  max-width: 150px;
   min-width: 10px;
 
-  max-height: 100px;
+  max-height: 150px;
   min-height: 10px;
   
   opacity: 0;

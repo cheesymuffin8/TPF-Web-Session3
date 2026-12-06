@@ -8,16 +8,16 @@ export default function MonComposant(props) {
     
     //animation qui joue quand la souris est sur un element
 
-    function monOver() {
-    
-        gsap.to(".imageCache", {
+    function monOver(event) {
+        const composant = event.currentTarget.closest(".monComposant");
+
+        gsap.to(composant.querySelector(".imageCache"), {
             opacity: 1,
             x:100
         });
 
-        gsap.to(".description", {
+        gsap.to(composant.querySelector(".description"), {
             opacity: 1,
-            stagger:0.25,
             x:100
         });
 
@@ -25,16 +25,16 @@ export default function MonComposant(props) {
 
     //animation qui joue quand la souris est hors d'un element
 
-    function monExit(){
+    function monExit(event){
+        const composant = event.currentTarget.closest(".monComposant");
 
-        gsap.to(".imageCache", {
+        gsap.to(composant.querySelector(".imageCache"), {
             opacity: 0,
             x:-100
         });
 
-        gsap.to(".description", {
+        gsap.to(composant.querySelector(".description"), {
             opacity: 0,
-            stagger:0.25,
             x:-100
         });
     }
@@ -61,7 +61,7 @@ export default function MonComposant(props) {
 
     return (
         <div className={"monComposant " + props.monCompo}>
-            <div>  
+            <div className="imageGroup">  
                 <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
             </div>
