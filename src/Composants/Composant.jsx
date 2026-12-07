@@ -60,7 +60,7 @@ export default function MonComposant(props) {
 
 
     return (
-        <div className={"monComposant " + props.monCompo}>
+        <div className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`}>
             <div className="imageGroup">  
                 <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
