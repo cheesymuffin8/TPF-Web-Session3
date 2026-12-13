@@ -3,48 +3,32 @@
 *{
   margin: 0px;
   padding: 0px;
+  box-sizing: border-box;
 }
-
+ /* Style du composant principal */
 .monCompo{
   position: relative;
   top: 0;
   left: 0;
+
   display: flex;
+  justify-content: center;
   flex-direction: row;
   align-items: center;
 
   border-radius: 2em;
-  padding: 10px;
-  gap: 10px;
-  width: 40em;
-  height: 10em;
 
+  padding: 1em;
+  gap: 5em;
+
+  width: 100%;
+  height: auto;
+  min-height: 10em;
+  margin-bottom: calc(5em + 6rem);
   color: black;
 }
 
 /* Distance entre chaque composant */
-
-.monCoin{
-  top: 5rem;
-  left: 10%;
-}
-
-.monPointExclamation{
-  left: 55%;
-}
-
-.monTetris{
-  top: 5rem;
-  left: 20%;
-}
-
-.monDoom{
-  left: 60%;
-}
-
-.monPacMan{
-  left: 35%;
-}
 
 .imageGroup{
   position: relative;
@@ -67,7 +51,7 @@ img{
 .imageCache{
   position: absolute;
   top: 0px;
-  left:0px;
+  left: 100%;
 
   max-width: 150px;
   min-width: 10px;
@@ -82,46 +66,43 @@ img{
 .sectionRetro{
   position: relative;
   isolation: isolate;
-}
-
-.arrierePlan{
-  position: absolute;
-  inset: 0;
-
-  max-width: none;
-  max-height: none;
   width: 100%;
-  height: 100%;
-
-  object-fit: cover;
-  z-index: -100;
-  pointer-events: none;
-  margin: 0;
+  background-image: url("/img/ArrierePlan.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
+
+/* Tete de page*/
 
 header{
   position: sticky;
   top: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 2.5em;
+
   display: flex;
+  flex-wrap: wrap;
   flex-direction: row;
   justify-content: center;
   align-items: center;
+
   gap: 1em;
 
-  background-color:chocolate;
-  height: 2em;
+  background: linear-gradient(to right, #ff7e5f, #feb47b);
+  
 
   z-index: 100;
 }
 
 header nav{
   display: flex;
+  flex-wrap: wrap;
   flex-direction: row;
   gap: 1em;
-
-
 }
-
+ /* Texte */
 p{
   font-family: 'Pixelify Sans';
   font-size: 1em;
@@ -131,10 +112,11 @@ p{
 
 h1{
   font-family: 'Pixelify Sans';
-  font-size: 4em;
+  font-size: clamp(2rem, 8vw, 4em);
   text-align: center;
-
-  height: 4em;
+  height: auto;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 h3{
@@ -149,20 +131,27 @@ h4{
 }
 
 .description{
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  left: 0;
+  right: 0;
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 
-  flex: 1 1 0;
+  flex: 0 1 auto;
   min-width: 0;
+  width: fit-content;
+  max-width: 100%;
+  visibility: hidden;
   opacity: 0;
 
   background-color:azure;
-  height: 60%;
-  border-radius: 2em;
+  height: 5em;
+  border-radius: 1em;
 } 
-
 
 span{
   font-family: 'Pixelify Sans';
@@ -175,10 +164,90 @@ a{
   color: black;
 }
 
-@media screen and (width <= 700px){
-  .monCoin,.monPointExclamation, .monTetris, .monDoom, .monPacMan{
-    top: 0;
-    left: 0;
-  }
+/* Tabulation*/
+.monComposant:focus-visible{
+  outline: 5px solid #f8f8f8;
+  outline-offset: 8px;
+  border-radius: 2em;
 }
+
+a:focus-visible{
+  outline: 2px solid #f8f8f8;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+
+/* Quand l'écran est petit */
+
+@media screen and (width <= 700px){
+
+  .monCompo{
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 10em;
+  }
+
+  /*Header centre */
+
+  header{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: auto;
+    min-height: 2.5em;
+    padding: 0.5em;
+  }
+
+  header nav{
+    justify-content: center;
+    width: 100%;
+  }
+
+  header span,
+  header nav a{
+    text-align: center;
+    font-size: 1.3em;
+  }
+
+  .monComposant{
+    margin-inline: auto;
+  }
+  /* Txt plus petit*/
+  h3{
+    font-size: clamp(1.5rem, 8vw, 2.5em);
+    overflow-wrap: anywhere;
+  }
+  
+  /*Image plus petite*/
+  img{
+  position: relative;
+  top: 0;
+  left: 0;
+  max-width: 8em;
+  min-width: 1em;
+
+  max-height: 8em;
+  min-height: 1em;
+  }
+
+  .imageCache{
+  position: absolute;
+  top: 0px;
+  left: 100%;
+
+  max-width: 8em;
+  min-width: 1em;
+
+  max-height: 8em;
+  min-height: 1em;
+  
+  opacity: 0;
+  z-index: -10;
+  }
+
+  } 
 

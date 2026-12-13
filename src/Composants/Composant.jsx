@@ -1,24 +1,31 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function MonComposant(props) {
+    const composantRef = useRef(null);
     
     //animation qui joue quand la souris est sur un element
-
     function monOver(event) {
         const composant = event.currentTarget.closest(".monComposant");
 
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 1,
-            x:100
+            x: 25,
+            duration: 0.5
         });
 
-        gsap.to(composant.querySelector(".description"), {
-            opacity: 1,
-            x:100
+        gsap.fromTo(composant.querySelector(".description"), {
+            autoAlpha: 0,
+            y: -50
+            
+        }, 
+        {
+            autoAlpha: 1,
+            y: 0,
+            duration: 0.5
         });
 
     }
@@ -30,38 +37,48 @@ export default function MonComposant(props) {
 
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 0,
-            x:-100
+            x: -100,
+              duration: 0.5,
+              delay: 0.5,
         });
 
         gsap.to(composant.querySelector(".description"), {
-            opacity: 0,
-            x:-100
+            autoAlpha: 0,
+            y: -50,
+            duration: 0.5,
+            delay: 0.5,
         });
     }
     
 
-  
-    function Scroll() {
+    // Animation qui joue quand l'element est visible
 
-        gsap.to(".body",{
-            backgroundColor: "#000000",
-            scrollTrigger: {
-                trigger: ".body",
-                start: "top top",
-                end: "bottom bottom",
-                scrub: true,
-                markers: true
-            }
-        })
-    }
+    useEffect(() => {
+        const contexte = gsap.context(() => {
+            gsap.fromTo(composantRef.current,
+                { autoAlpha: 0 },
+                {
+                    autoAlpha: 1,
+                    duration: 1.5,
+                    ease: "power2.out",
 
-     useEffect(() => {
-        Scroll();
-    }, []); 
+                    scrollTrigger: {
+                        trigger: composantRef.current,
+                        start: "top 85%",
+                        stagger: 0.5,
+                        once: true
+                    }
+                }
+            );
+        }, composantRef);
+
+        return () => contexte.revert();
+    }, []);
 
 
     return (
-        <div className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`}>
+        <div ref={composantRef} className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`} tabIndex={0} onFocus={monOver} onBlur={monExit} role="group" aria-label={props.titre} >
+        
             <div className="imageGroup">  
                 <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>

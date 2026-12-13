@@ -4,13 +4,12 @@ import MonMahmoud from "./Composants/Mahmoud";
 import { gsap } from "gsap";
 
 
-
 export default function App() {
 
     return (
     <>
     <header>
-        <span>Raccourcis pour naviguer sur le site:</span>
+        <span>Raccourcis :</span>
         <nav>
           <a href="#Raccourcis1">Années 1980 et 1990</a>
           <a href="#Raccourcis2">Années 2000 et 2010</a>
@@ -23,10 +22,9 @@ export default function App() {
     
     <div className="sectionRetro">
 
-      <img className="arrierePlan" src="img/ArrierePlan.jpg" alt="arrierePlan"/>
       <h3 id="Raccourcis1" className="Raccourcis1">Jeux vidéo des années 1980 et 1990</h3>
 
-      <Composant className="monCoin" image="coin.png" titre="Coin" image2="FloppyDisk.png" behindName="imgFloppy" imageCache="imageCache" monCompo="monCompo" description="Son classique d'une piece de monnais du jeu Mario Bros"/>
+      <Composant className="monCoin" image="coin.png" titre="Monnaie" image2="FloppyDisk.png" behindName="imgFloppy" imageCache="imageCache" monCompo="monCompo" description="Son classique d'une piece de monnais du jeu Mario Bros"/>
       <Composant className="monPointExclamation" image="PointExclamation.png" titre="Point d'exclamation" image2="FloppyDisk.png" behindName="imgFloppy" imageCache="imageCache" monCompo="monCompo" description="Son classique quand un ennemi te repère dans Metal Gear Solid"/>
       <Composant className="monTetris" image="Tetris.jpg" titre="Tetris" image2="FloppyDisk.png" behindName="imgFloppy" imageCache="imageCache" monCompo="monCompo" description="Music emblématique du jeu Tetris 1989"/>
       <Composant className="monDoom" image="Doom.jpg" titre="Doom" image2="FloppyDisk.png" behindName="imgFloppy" imageCache="imageCache" monCompo="monCompo" description="Music emblématique du jeu Doom 1993 qui s'appelle; At DOOM's Gate"/>
