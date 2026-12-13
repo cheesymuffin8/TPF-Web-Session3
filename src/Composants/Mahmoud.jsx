@@ -10,12 +10,12 @@ export default function MonMahmoud(props) {
 
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 1,
-            x:100
+            x:160
         });
 
         gsap.to(composant.querySelector(".description"), {
             opacity: 1,
-            x:250,
+            x:300,
             y:-157
         });
 

@@ -15,8 +15,42 @@
 
 .MonSA2 {
     position: absolute;
-    top: 1600px;
-    left: 200px;
+    top: 1500px;
+    left: 100px;
     width: 30%;
 }
 
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 200px; 
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 10px;
+}
+
+.MonGTA {
+    position: absolute;
+    top: 1800px;
+    left: 1000px;
+    width: 30%;
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 10px;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 50px;
+}
