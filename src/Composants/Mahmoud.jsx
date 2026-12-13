@@ -9,13 +9,13 @@ export default function MonMahmoud(props) {
         const composant = event.currentTarget.closest(".monMahmoud");
 
         gsap.to(composant.querySelector(".imageCache"), {
-            opacity: 1,
-            x:160
+            autoAlpha: 1,
+            x:0
         });
 
         gsap.to(composant.querySelector(".description"), {
-            opacity: 1,
-            x:300,
+            autoAlpha: 1,
+            x:280,
             y:-157
         });
 
@@ -27,12 +27,12 @@ export default function MonMahmoud(props) {
         const composant = event.currentTarget.closest(".monMahmoud");
 
         gsap.to(composant.querySelector(".imageCache"), {
-            opacity: 0,
-            x:0
+            autoAlpha: 0,
+            x:-175
         });
 
         gsap.to(composant.querySelector(".description"), {
-            opacity: 0,
+            autoAlpha: 0,
             x:100
         });
     }

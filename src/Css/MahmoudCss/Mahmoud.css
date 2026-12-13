@@ -1,6 +1,6 @@
 .WindowsXP{
   position: absolute;
-  top: 1235px;
+  top: 1975px;
   max-width: none;
   max-height: none;
   width: 100%;
@@ -8,14 +8,11 @@
  
 }
 
-.Raccourcis2 {
-    position: relative;
-    top: 150px;
-}
+
 
 .MonSA2 {
     position: absolute;
-    top: 1500px;
+    top: 2300px;
     left: 100px;
     width: 30%;
 }
@@ -36,7 +33,7 @@
 
 .MonGTA {
     position: absolute;
-    top: 1800px;
+    top: 2500px;
     left: 1000px;
     width: 30%;
 }
