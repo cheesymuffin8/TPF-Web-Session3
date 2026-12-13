@@ -49,6 +49,7 @@ export default function MonComposant(props) {
             delay: 0.5,
         });
     }
+    
 
     // Animation qui joue quand l'element est visible
 
