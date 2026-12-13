@@ -8,18 +8,24 @@ export default function MonComposant(props) {
     const composantRef = useRef(null);
     
     //animation qui joue quand la souris est sur un element
-
     function monOver(event) {
         const composant = event.currentTarget.closest(".monComposant");
 
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 1,
-            x:100
+            x: 25,
+            duration: 0.5
         });
 
-        gsap.to(composant.querySelector(".description"), {
-            opacity: 1,
-            x:100
+        gsap.fromTo(composant.querySelector(".description"), {
+            autoAlpha: 0,
+            y: -50
+            
+        }, 
+        {
+            autoAlpha: 1,
+            y: 0,
+            duration: 0.5
         });
 
     }
@@ -31,14 +37,20 @@ export default function MonComposant(props) {
 
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 0,
-            x:-100
+            x: -100,
+              duration: 0.5,
+              delay: 0.5,
         });
 
         gsap.to(composant.querySelector(".description"), {
-            opacity: 0,
-            x:-100
+            autoAlpha: 0,
+            y: -50,
+            duration: 0.5,
+            delay: 0.5,
         });
     }
+
+    // Animation qui joue quand l'element est visible
 
     useEffect(() => {
         const contexte = gsap.context(() => {
