@@ -4,7 +4,7 @@
   margin: 0px;
   padding: 0px;
 }
-
+ /* Style du composant principal */
 .monCompo{
   position: relative;
   top: 0;
@@ -99,6 +99,8 @@ img{
   margin: 0;
 }
 
+/* Tete de page*/
+
 header{
   position: sticky;
   top: 0;
@@ -109,7 +111,7 @@ header{
   gap: 1em;
 
   background-color:chocolate;
-  height: 2em;
+  height: 2.5em;
 
   z-index: 100;
 }
@@ -121,7 +123,7 @@ header nav{
 
 
 }
-
+ /* Texte */
 p{
   font-family: 'Pixelify Sans';
   font-size: 1em;
@@ -163,7 +165,6 @@ h4{
   border-radius: 2em;
 } 
 
-
 span{
   font-family: 'Pixelify Sans';
   font-size: 1.5em;
@@ -174,6 +175,22 @@ a{
   font-size: 1.5em;
   color: black;
 }
+
+/* Tabulation*/
+.monComposant:focus-visible{
+  outline: 5px solid #f8f8f8;
+  outline-offset: 8px;
+  border-radius: 2em;
+}
+
+a:focus-visible{
+  outline: 2px solid #f8f8f8;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+
+/* Quand l'écran est petit */
 
 @media screen and (width <= 700px){
   .monCoin,.monPointExclamation, .monTetris, .monDoom, .monPacMan{

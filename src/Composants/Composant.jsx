@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
 export default function MonComposant(props) {
+    const composantRef = useRef(null);
     
     //animation qui joue quand la souris est sur un element
 
@@ -39,28 +40,32 @@ export default function MonComposant(props) {
         });
     }
 
-  
-    function Scroll() {
+    useEffect(() => {
+        const contexte = gsap.context(() => {
+            gsap.fromTo(composantRef.current,
+                { autoAlpha: 0 },
+                {
+                    autoAlpha: 1,
+                    duration: 1.5,
+                    ease: "power2.out",
 
-        gsap.to(".body",{
-            backgroundColor: "#000000",
-            scrollTrigger: {
-                trigger: ".body",
-                start: "top top",
-                end: "bottom bottom",
-                scrub: true,
-                markers: true
-            }
-        })
-    }
+                    scrollTrigger: {
+                        trigger: composantRef.current,
+                        start: "top 85%",
+                        stagger: 0.5,
+                        once: true
+                    }
+                }
+            );
+        }, composantRef);
 
-     useEffect(() => {
-        Scroll();
-    }, []); 
+        return () => contexte.revert();
+    }, []);
 
 
     return (
-        <div className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`}>
+        <div ref={composantRef} className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`} tabIndex={0} onFocus={monOver} onBlur={monExit} role="group" aria-label={props.titre} >
+        
             <div className="imageGroup">  
                 <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
