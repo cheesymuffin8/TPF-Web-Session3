@@ -12,7 +12,7 @@
 
 .MonSA2 {
     position: absolute;
-    top: 2300px;
+    top: 2200px;
     left: 100px;
     width: 30%;
 }
@@ -34,7 +34,7 @@
 .MonGTA {
     position: absolute;
     top: 2500px;
-    left: 1000px;
+    left: 1100px;
     width: 30%;
 }
 
@@ -50,4 +50,25 @@
   max-height: none;
   width: 180px; 
   top: 50px;
+}
+
+.MonHALO {
+    position: absolute;
+    top: 2600px;
+    left: 400px;
+    width: 30%;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 230px; 
+  top: 10px;
+}
+
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 200px; 
+  top: 60px;
 }

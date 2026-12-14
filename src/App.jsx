@@ -39,6 +39,7 @@ export default function App() {
     
     <MonMahmoud className="MonSA2" image="SA2Cover.png" titre="Escape From The City" image2="SA2Disc.png" description="Musique iconic du premier niveau de Sonic Adventure 2"/>
     <MonMahmoud className="MonGTA" image="GTASACover.png" titre="Theme from San Andreas" image2="GTASADisc.png" description="Musique emblématique du jeu Grand Theft Auto San Andreas"/>
+    <MonMahmoud className="MonHALO" image="Halocover.png" titre="Theme from San Andreas" image2="HaloDisc.png" description="Musique emblématique du jeu Grand Theft Auto San Andreas"/>
    </div>   
 
     <h3 id="Raccourcis3" className="Raccourcis3">Jeux vidéo des années 2020 à aujourd'hui</h3>
