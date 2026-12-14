@@ -1,0 +1,78 @@
+.WindowsXP{
+  position: absolute;
+  top: 1975px;
+  max-width: none;
+  max-height: none;
+  width: 100%;
+  z-index: -100;
+ 
+}
+
+.Raccourcis2 {
+    position: absolute;
+    top: 2000px;
+    left: 1100px;
+}
+
+.MonSA2 {
+    position: absolute;
+    top: 2200px;
+    left: 100px;
+    width: 30%;
+}
+
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 200px; 
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 10px;
+}
+
+.MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: 1100px;
+    width: 30%;
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 10px;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 180px; 
+  top: 50px;
+}
+
+.MonHALO {
+    position: absolute;
+    top: 2600px;
+    left: 400px;
+    width: 30%;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 230px; 
+  top: 10px;
+}
+
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 200px; 
+  top: 60px;
+}
