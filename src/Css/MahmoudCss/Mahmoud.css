@@ -8,7 +8,11 @@
  
 }
 
-
+.Raccourcis2 {
+    position: absolute;
+    top: 2000px;
+    left: 1100px;
+}
 
 .MonSA2 {
     position: absolute;
