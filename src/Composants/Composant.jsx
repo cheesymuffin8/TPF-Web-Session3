@@ -38,8 +38,8 @@ export default function MonComposant(props) {
         gsap.to(composant.querySelector(".imageCache"), {
             opacity: 0,
             x: -100,
-              duration: 0.5,
-              delay: 0.5,
+            duration: 0.5,
+            delay: 0.5,
         });
 
         gsap.to(composant.querySelector(".description"), {

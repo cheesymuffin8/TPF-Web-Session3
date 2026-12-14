@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
  /* Style du composant principal */
+
+ body{
+  background: linear-gradient(to top, #5f93fc, #3f69bb);
+ }
 .monCompo{
   position: relative;
   top: 0;
@@ -67,7 +71,7 @@ img{
   position: relative;
   isolation: isolate;
   width: 100%;
-  background-image: url("/img/ArrierePlan.jpg");
+  background-image: url("/img/ArrierePlan.png");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -215,6 +219,13 @@ a:focus-visible{
 
   .monComposant{
     margin-inline: auto;
+  }
+
+  .monCompo{
+  display: flex;
+  justify-content: left;
+  flex-direction: row;
+  align-items: left;
   }
   /* Txt plus petit*/
   h3{
