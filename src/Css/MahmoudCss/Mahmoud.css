@@ -8,11 +8,7 @@
  
 }
 
-.Raccourcis2 {
-    position: absolute;
-    top: 2000px;
-    left: 1100px;
-}
+
 
 .MonSA2 {
     position: absolute;
@@ -33,6 +29,9 @@
   max-height: none;
   width: 180px; 
   top: 10px;
+  cursor: grab;
+  z-index: -1;
+ 
 }
 
 .MonGTA {
@@ -54,13 +53,15 @@
   max-height: none;
   width: 180px; 
   top: 50px;
+  cursor: grab;
+  left: 160px;
 }
 
 .MonHALO {
-    position: absolute;
-    top: 2600px;
-    left: 400px;
-    width: 30%;
+  position: absolute;
+  top: 2600px;
+  left: 400px;
+  width: 40%;
 }
 
 .imageGroup img[src*="Halocover.png"] {
@@ -75,4 +76,6 @@
   max-height: none;
   width: 200px; 
   top: 60px;
+  left: 200px;
+  cursor: grab;
 }
