@@ -17,9 +17,12 @@ export default function App() {
         </nav>
     </header>
 
+    <div className="Gros"></div>
+
     <h1>Bienvenue au musée des musiques et des sons iconiques des jeux vidéos</h1>
 
-    
+    <div className="Gros"></div>
+
     <div className="sectionRetro">
 
       <h3 id="Raccourcis1" className="Raccourcis1">Jeux vidéo des années 1980 et 1990</h3>

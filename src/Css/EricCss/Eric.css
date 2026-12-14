@@ -168,6 +168,9 @@ a{
   color: black;
 }
 
+.Gros{
+  height: 1em;
+}
 /* Tabulation*/
 .monComposant:focus-visible{
   outline: 5px solid #f8f8f8;
