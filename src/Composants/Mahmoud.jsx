@@ -46,6 +46,7 @@ const MahmoudRef = useRef(null);
         });
     }
 
+    //Permet de prendre un élément et de le déplacer en enfoncant le boton gauche de la souris
 
     useEffect(() => {
         const contexte = gsap.context(() => {

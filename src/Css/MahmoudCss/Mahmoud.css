@@ -1,10 +1,12 @@
 .section2000 {
   position: relative;
-  height: 1080px;
+  height: 1180px;
   background-image: url(img/windowsXP.png);
   background-size: 100% 100%;
   isolation: isolate;
 }
+
+/* Saisie de texte: Jeux vidéo des années 2000 et 2010 */
 
 .Raccourcis2 {
   font-size: calc(20px + 1.5vw);
@@ -12,7 +14,11 @@
   left: 50%;
   translate: -50% 0;
   top: 50px;
+  -webkit-text-stroke: 2px black;
+  color: white;
 }
+
+/* Sonic Adventure 2 */
 
 .MonSA2 {
     position: absolute;
@@ -21,6 +27,7 @@
     width: 30%;
 }
 
+      /* Sonic Adventure 2 couverture du jeu */
 
 .imageGroup img[src*="SA2Cover.png"] {
   max-width: none;
@@ -30,15 +37,20 @@
   z-index: 2;
 }
 
+      /* Sonic Adventure 2 CD du jeu */
+
 .imageGroup img[src*="SA2Disc.png"] {
   max-width: none;
   max-height: none;
   width: 180px; 
-  top: 50px;
+  top: 10px;
   cursor: grab;
   left: 160px;
  
 }
+
+/* GTA San Andreas */
+
 
 .MonGTA {
     position: absolute;
@@ -47,6 +59,8 @@
     width: 30%;
 }
 
+      /* GTA San Andreas couverture du jeu */
+
 .imageGroup img[src*="GTASACover.png"] {
   max-width: none;
   max-height: none;
@@ -54,6 +68,8 @@
   top: 10px;
   z-index: 2;
 }
+
+    /* GTA San Andreas CD du jeu */
 
 .imageGroup img[src*="GTASADisc.png"] {
   max-width: none;
@@ -64,12 +80,17 @@
   left: 160px;
 }
 
+
+/* Halo */
+
 .MonHALO {
   position: absolute;
   right: 30%;
   top: 700px;
   width: 40%;
 }
+
+      /* Halo couverture du jeu */
 
 .imageGroup img[src*="Halocover.png"] {
   max-width: none;
@@ -78,6 +99,8 @@
   top: 10px;
   z-index: 2;
 }
+
+      /* Halo CD du jeu */
 
 .imageGroup img[src*="HaloDisc.png"] {
   max-width: none;
@@ -88,25 +111,80 @@
   cursor: grab;
 }
 
+/* Modification des éléments du site lorsque le width est inférieur ou égal à 1400px */
+
 @media screen and (width <= 1400px){
+  .Raccourcis2 {
+    font-size: 40px;
+    width: 100%;
+  }
+
+  .MonSA2{
+    width: 55%;
+    font-size: calc(10px + 1vw);
+  }
+
+.imageGroup img[src*="SA2Disc.png"] {
+  top: 10px;
+}
   .MonGTA {
-    left: 30%;
+    left: 5%;
+    width: 55%;
+    font-size: 13px;
   }
 
   .MonHALO {
-    left: 20%;
+    left: 15%;
+    width: 45%;
+    font-size: 13px;
   }
 }
 
+
+/* Modification des éléments du site lorsque le width est inférieur ou égal à 700px */
+
 @media screen and (width <= 700px){
   .MonSA2{
-    left: 3%;
-  }
-  .MonGTA {
-    left: 3%;
+    left: -14%;
+    font-size: 11px;
+    height: 300px;
   }
 
-  .MonHALO {
-    left: 0%;
+    .imageGroup img[src*="SA2Cover.png"] {
+  left: 80px;
+}
+
+  .imageGroup img[src*="SA2Disc.png"] {
+  top: 10px;
+  left: 240px;
+}
+
+  .MonGTA {
+    left: -20%;
+    width: 60%;
+    font-size: 11px;
+    height: 380px;
   }
+
+  .imageGroup img[src*="GTASACover.png"] {
+  left: 110px;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  left: 280px;
+}
+
+  .MonHALO {
+    left: -7%;
+    height: 400px;
+    width: 48%;
+  }
+
+   .imageGroup img[src*="Halocover.png"] {
+  left: 50px;
+}
+
+.imageGroup img[src*="HaloDisc.png"] {
+  left: 250px;
+}
 }
