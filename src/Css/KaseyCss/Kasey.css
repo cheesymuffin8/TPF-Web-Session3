@@ -37,7 +37,7 @@
     isolation: isolate;
     width: 100%;
     height: 1300px;
-    background-image: url(img/GridSquareBG_Dark.jpg);
+    background-image: url(../../assets/GridSquareBG_Dark.jpg);
     background-size: 30px 30px;
     background-position: var(--bg-x) var(--bg-y);
     animation:
