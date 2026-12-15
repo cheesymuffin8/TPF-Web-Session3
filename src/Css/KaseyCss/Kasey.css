@@ -1,47 +1,62 @@
 @import url('https://fonts.googleapis.com/css2?family=Shippori+Antique&family=Text+Me+One&display=swap');
 
 :root {
-    --text-color: rgb(37, 42, 109);
+    --text-color: rgb(201, 200, 255);
 }
 
-p {
+.modernCard_desc {
     font-family: "Text Me One", sans-serif;
     font-size: 1em;
     text-wrap: break-word;
     font-weight: bold;
     color: var(--text-color);
+    text-shadow: 0px 0px 5px rgb(178, 169, 255);
 }
 
-h1 {
+.modernCard_title {
     font-family: "Text Me One", sans-serif;
-    font-size: clamp(2rem, 8vw, 4em);
-    text-align: center;
-    height: auto;
-    max-width: 100%;
-    overflow-wrap: anywhere;
+    font-size: 2em;
     color: var(--text-color);
+    text-shadow: 0px 0px 5px rgb(178, 169, 255);
 }
 
-h3 {
+#Raccourcis3 {
+    position: absolute;
+    top: 20px;
+    left: 50px;
     font-family: "Text Me One", sans-serif;
     font-size: 2.5em;
     text-align: center;
     color: var(--text-color);
+    text-shadow: 0px 0px 15px rgb(124, 110, 255);
+    background-color: rgba(63, 162, 255, 0.25);
+    backdrop-filter: blur(0.15vw);
+    padding: 10px;
+    border-radius: 0.3vw;
 }
 
-h4 {
-    font-family: "Text Me One", sans-serif;
-    font-size: 2em;
-    color: var(--text-color);
+@property --bg-x {
+    syntax: "<length>";
+    inherits: false;
+    initial-value: 0px;
 }
 
-@keyframes BGMovement {
-    0% {
-        background-position: 0px 0px;
-    }
-    100% {
-        background-position: 60px 60px;
-    }
+@property --bg-y {
+    syntax: "<length>";
+    inherits: false;
+    initial-value: 0px;
+}
+
+@keyframes BGMoveX {
+    0%   { --bg-x: 0px; }
+    50%  { --bg-x: 4500px; }
+    100% { --bg-x: 0px; }
+}
+
+@keyframes BGMoveY {
+    0%   { --bg-y: 0px; }
+    50%  { --bg-y: 3600px; }
+    100% { --bg-y: 7200px; }
 }
 
 .SectionModerne {
@@ -49,10 +64,13 @@ h4 {
     top: 2975px;
     width: 100%;
     z-index: -100;
-    height: 1000px;
-    background-image: url(img/GridSquareBG.jpg);
+    height: 1300px;
+    background-image: url(img/GridSquareBG_Dark.jpg);
     background-size: 30px 30px;
-    animation: BGMovement 5s linear infinite;
+    background-position: var(--bg-x) var(--bg-y);
+    animation:
+        BGMoveX 120s cubic-bezier(0.37, 0, 0.63, 1) infinite,
+        BGMoveY 120s linear infinite;
     font-family: "Courier New", Courier, monospace;
 }
 
@@ -65,22 +83,15 @@ h4 {
     mix-blend-mode: color;
 }
 
-.Raccourcis3 {
-    position: absolute;
-    top: 5px;
-    left: 50px;
-}
-
-.Portal2Card {
-    position: absolute;
-    top: 100px;
-    left: 100px;
-    width: 30%;
-}
-
 .modernCard_images {
     position: relative;
     width: fit-content;
+    cursor: pointer;
+    border-radius: 0.3vw;
+}
+
+.modernCard_images img:not(.modernCard_usb) {
+    border-radius: 0.3vw;
 }
 
 .modernCard_images img {
@@ -102,17 +113,29 @@ h4 {
     width: fit-content;
     margin: 5px;
     padding: 10px;
+    background-color: rgba(63, 162, 255, 0.25);
+    border-radius: 0.3vw;
     backdrop-filter: blur(0.15vw);
+    visibility: hidden;
+}
 
+.Portal2Card {
+    position: absolute;
+    top: 150px;
+    left: 100px;
+    width: fit-content;
+}
 
-    &::before{
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: -1;
-        background-image: url("/img/ModernBackgroundColorFilter.jpg");
-        background-size: 100% 100%;
-        opacity: 0.25;
-        border-radius: 0.3vw;
-    }
+.EternalCard {
+    position: absolute;
+    top: 1000px;
+    left: 75%;
+    width: fit-content;
+}
+
+.UndertaleCard {
+    position: absolute;
+    top: 550px;
+    left: 40%;
+    width: fit-content;
 }

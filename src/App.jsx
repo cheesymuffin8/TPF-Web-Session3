@@ -45,8 +45,10 @@ export default function App() {
     
     <div className='SectionModerne'>
       <img src="img/ModernBackgroundColorFilter.jpg" alt="" className="BackgroundColorFilter"/>
-      <h3 id="Raccourcis3" className="Raccourcis3">Jeux vidéo des années 2010 à aujourd'hui</h3>
+      <h3 id="Raccourcis3">Jeux vidéo des années 2010 à aujourd'hui</h3>
       <ModernCard className="Portal2Card" image="Portal2.jpg" titre="Portal 2" image2="USBDrive.png" description="Musique joué a la fin de Portal 2"></ModernCard>
+      <ModernCard className="EternalCard" image="DoomEternal.jpg" titre="Doom Eternal" image2="USBDrive.png" description="Musique joué durant des batailles"></ModernCard>
+      <ModernCard className="UndertaleCard" image="Undertale.jpg" titre="Undertale" image2="USBDrive.png" description="Musique joué durant l'introduction des ruines dans Undertale"></ModernCard>
     </div>
     </>
   )

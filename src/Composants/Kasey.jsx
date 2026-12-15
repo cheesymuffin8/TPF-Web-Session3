@@ -53,11 +53,14 @@ export default function ModernMusicCard(props) {
     useEffect(() => {
         const contexte = gsap.context(() => {
             gsap.fromTo(cardRef.current,
-                { autoAlpha: 0 },
+                { autoAlpha: 0, translateY: -25, scale: 0.9},
                 {
                     autoAlpha: 1,
                     duration: 1.5,
-                    ease: "linear",
+                    ease: "expo.out",
+
+                    translateY: 0,
+                    scale: 1,
 
                     scrollTrigger: {
                         trigger: cardRef.current,
@@ -81,9 +84,9 @@ export default function ModernMusicCard(props) {
 
             <div className={"modernCard_info "}> 
                 <div>
-                    <h4> {props.titre} </h4> 
+                    <h4 className="modernCard_title"> {props.titre} </h4> 
                 </div> 
-                <p> {props.description} </p>
+                <p className="modernCard_desc"> {props.description} </p>
             </div>
 
         </div>
