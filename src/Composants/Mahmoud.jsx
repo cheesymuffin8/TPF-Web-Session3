@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "gsap";
 import { Draggable } from "gsap/Draggable";
-
+import { playTrack } from "../playAudio";
 
 gsap.registerPlugin(Draggable);
 
@@ -76,7 +76,7 @@ const MahmoudRef = useRef(null);
     return (
         <div ref={MahmoudRef} className={`monMahmoud ${props.monMahmoud ?? ""} ${props.className ?? ""}`}>
             <div className="imageGroup"  onMouseEnter={monOver} onMouseLeave={monExit} >  
-                <img src={"img/" + props.image} alt={props.titre}/>
+                <img src={"img/" + props.image} alt={props.titre} onClick={() => playTrack(props.image, props.audio)}/>
                 <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
             </div>
 

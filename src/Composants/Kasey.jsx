@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
+import { playTrack } from "../playAudio";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -78,8 +79,8 @@ export default function ModernMusicCard(props) {
     return (
         <div ref={cardRef} className={`ModernMusicCard ${props.className ?? ""}`} tabIndex={0} onFocus={showDetails} onBlur={hideDetails} role="group" aria-label={props.titre} >
             <div className="modernCard_images">
-                <img className={"modernCard_usb " + props.modernCard_usb} src={"img/" + props.image2} alt={props.behindName}/>
-                <img src={"img/" + props.image} alt={props.titre} onMouseEnter={showDetails} onMouseLeave={hideDetails}/>
+                <img className={"modernCard_usb " + props.modernCard_usb} src={"img/" + props.image2} alt={props.behindName} />
+                <img src={"img/" + props.image} alt={props.titre} onMouseEnter={showDetails} onMouseLeave={hideDetails} onClick={() => playTrack(props.image, props.audio)}/>
             </div>
 
             <div className={"modernCard_info "}> 

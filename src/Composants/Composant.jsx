@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
-
+import { playTrack } from "../playAudio";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -81,8 +81,8 @@ export default function MonComposant(props) {
         <div ref={composantRef} className={`monComposant ${props.monCompo ?? ""} ${props.className ?? ""}`} tabIndex={0} onFocus={monOver} onBlur={monExit} role="group" aria-label={props.titre} >
         
             <div className="imageGroup">  
-                <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit}/>
-                <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName}/>
+                <img src={"img/" + props.image} alt={props.titre} onMouseEnter={monOver} onMouseLeave={monExit} onClick={() => playTrack(props.image, props.audio)}/>
+                <img className={"imageCache " + props.imageCache} src={"img/" + props.image2} alt={props.behindName} />
             </div>
 
             

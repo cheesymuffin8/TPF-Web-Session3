@@ -149,6 +149,10 @@
     #Raccourcis3 {
         left: 0%;
     }
+
+    .SectionModerne {
+        background-size: 60px 60px;
+    }
 }
 
 @media screen and (width <= 500px){

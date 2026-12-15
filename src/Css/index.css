@@ -1,3 +1,93 @@
 #root {
     overflow: hidden;
 }
+
+#audioPlayerWrapper{
+    display: flex;
+    justify-content: center;
+    position:fixed;
+    bottom: 0%;
+    z-index: 1000;
+    width: 100%;
+}
+
+#audioPlayer {
+    display: flex;
+    position: relative;
+    bottom: 50px;
+    flex: 1;
+    max-width: 600px;
+    margin-inline: 50px;
+    height: 80px;
+
+    flex-direction: row;
+    align-items: center;
+
+    background-color: rgba(255,255,255,0.5);
+    backdrop-filter: blur(0.2vw);
+    border-radius: 0.3vw;
+    filter: drop-shadow(0 0px 10px rgba(0, 0, 0, 0.9));
+
+    & #musicCover {
+        flex: 0 0 auto;
+        height: 100%;
+        aspect-ratio: 1/1;
+        padding: 5px;
+
+        & img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border-radius: 0.2vw;
+        }
+    }
+
+    & audio {
+        flex: 1;
+        min-width: 0;
+    }
+
+    & audio::-webkit-media-controls-panel {
+        background-color: transparent;
+        filter: invert() drop-shadow(0 0px 2px rgba(0, 0, 0, 0.9));
+    }
+
+    & audio::-webkit-media-controls-enclosure {
+        background: transparent;
+        border-radius: 0;
+    }
+}
+
+@media screen and (width <= 500px){
+    .audioPlayer {
+        left: 10%;
+    }
+
+    .UndertaleCard {
+        left: 10%;
+    }
+
+    .EternalCard {
+        left: 10%;
+    }
+}
+
+@media screen and (width <= 400px) {
+    #audioPlayer  {
+        height: 60px;
+        & audio {
+            zoom: 0.85;
+        }
+    }
+}
+
+@media screen and (width <= 340px) {
+    #audioPlayer {
+
+        height: 50px;
+
+        & audio {
+            zoom: 0.85;
+        }
+    }
+}
