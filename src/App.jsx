@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import Composant from "./Composants/Composant";
 import MonMahmoud from "./Composants/Mahmoud";
+import ModernCard from "./Composants/Kasey";
 import { gsap } from "gsap";
 
 
@@ -32,17 +33,21 @@ export default function App() {
     </div>
 
 
-   <div className='section2000'>
+    <div className='section2000'>
 
-    <img className='WindowsXP' src='img/windowsXP.png'/>
-    <h3 id="Raccourcis2" className="Raccourcis2">Jeux vidéo des années 2000 et 2010</h3>
+      <img className='WindowsXP' src='img/windowsXP.png'/>
+      <h3 id="Raccourcis2" className="Raccourcis2">Jeux vidéo des années 2000 et 2010</h3>
     
-    <MonMahmoud className="MonSA2" image="SA2Cover.png" titre="Escape From The City" image2="SA2Disc.png" description="Musique iconic du premier niveau de Sonic Adventure 2"/>
-    <MonMahmoud className="MonGTA" image="GTASACover.png" titre="Theme from San Andreas" image2="GTASADisc.png" description="Musique emblématique du jeu Grand Theft Auto San Andreas"/>
-    <MonMahmoud className="MonHALO" image="Halocover.png" titre="Halo" image2="HaloDisc.png" description="Musique emblématique du menu principal du jeu Halo: Combat Evolved"/>
-   </div>   
-
-    <h3 id="Raccourcis3" className="Raccourcis3">Jeux vidéo des années 2020 à aujourd'hui</h3>
+      <MonMahmoud className="MonSA2" image="SA2Cover.png" titre="Escape From The City" image2="SA2Disc.png" description="Musique iconic du premier niveau de Sonic Adventure 2"/>
+      <MonMahmoud className="MonGTA" image="GTASACover.png" titre="Theme from San Andreas" image2="GTASADisc.png" description="Musique emblématique du jeu Grand Theft Auto San Andreas"/>
+      <MonMahmoud className="MonHALO" image="Halocover.png" titre="Halo" image2="HaloDisc.png" description="Musique emblématique du menu principal du jeu Halo: Combat Evolved"/>
+    </div>   
+    
+    <div className='SectionModerne'>
+      <img src="img/ModernBackgroundColorFilter.jpg" alt="" className="BackgroundColorFilter"/>
+      <h3 id="Raccourcis3" className="Raccourcis3">Jeux vidéo des années 2010 à aujourd'hui</h3>
+      <ModernCard className="Portal2Card" image="Portal2.jpg" titre="Portal 2" image2="USBDrive.png" description="Musique joué a la fin de Portal 2"></ModernCard>
+    </div>
     </>
   )
 }

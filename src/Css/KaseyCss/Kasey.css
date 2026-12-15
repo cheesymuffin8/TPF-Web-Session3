@@ -1,4 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Antique&family=Text+Me+One&display=swap');
+
+:root {
+    --text-color: rgb(37, 42, 109);
+}
+
+p {
+    font-family: "Text Me One", sans-serif;
+    font-size: 1em;
+    text-wrap: break-word;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+h1 {
+    font-family: "Text Me One", sans-serif;
+    font-size: clamp(2rem, 8vw, 4em);
+    text-align: center;
+    height: auto;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    color: var(--text-color);
+}
+
+h3 {
+    font-family: "Text Me One", sans-serif;
+    font-size: 2.5em;
+    text-align: center;
+    color: var(--text-color);
+}
+
+h4 {
+    font-family: "Text Me One", sans-serif;
+    font-size: 2em;
+    color: var(--text-color);
+}
+
+@keyframes BGMovement {
+    0% {
+        background-position: 0px 0px;
+    }
+    100% {
+        background-position: 60px 60px;
+    }
+}
+
+.SectionModerne {
+    position: absolute;
+    top: 2975px;
+    width: 100%;
+    z-index: -100;
+    height: 1000px;
+    background-image: url(img/GridSquareBG.jpg);
+    background-size: 30px 30px;
+    animation: BGMovement 5s linear infinite;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.BackgroundColorFilter {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    mix-blend-mode: color;
+}
+
 .Raccourcis3 {
+    position: absolute;
+    top: 5px;
+    left: 50px;
+}
+
+.Portal2Card {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    width: 30%;
+}
+
+.modernCard_images {
     position: relative;
-    top: 1000px;
+    width: fit-content;
+}
+
+.modernCard_images img {
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+.modernCard_images .modernCard_usb {
+    position: absolute;
+    top: 0;
+    left: 100%;
+    z-index: 0;
+    opacity: 0;
+    transform: translateX(-100px);
+}
+
+.modernCard_info {
+    width: fit-content;
+    margin: 5px;
+    padding: 10px;
+    backdrop-filter: blur(0.15vw);
+
+
+    &::before{
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background-image: url("/img/ModernBackgroundColorFilter.jpg");
+        background-size: 100% 100%;
+        opacity: 0.25;
+        border-radius: 0.3vw;
+    }
 }
