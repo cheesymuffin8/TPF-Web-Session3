@@ -1,5 +1,6 @@
 {
   "name": "tpf-web-session3",
+  "homepage": "https://cheesymuffin8.github.io/tpf-web-session3/",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -23,6 +24,6 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
-    "vite": "^8.4.0"
+    "vite": "^8.4.4"
   }
 }
