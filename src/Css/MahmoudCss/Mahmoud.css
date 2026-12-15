@@ -1,17 +1,17 @@
 .WindowsXP{
   position: absolute;
-  top: 1975px;
+  top: 1805px;
   max-width: none;
   max-height: none;
-  width: 100%;
+  width: 120%;
   z-index: -100;
  
 }
 
 .Raccourcis2 {
-    position: absolute;
-    top: 2000px;
-    left: 1100px;
+  font-size: 2.5rem;
+  position: relative;
+  top: -150px;
 }
 
 .MonSA2 {
@@ -26,6 +26,7 @@
   max-width: none;
   max-height: none;
   width: 200px; 
+  z-index: 2;
 }
 
 .imageGroup img[src*="SA2Disc.png"] {
@@ -33,11 +34,14 @@
   max-height: none;
   width: 180px; 
   top: 10px;
+  cursor: grab;
+  z-index: -1;
+ 
 }
 
 .MonGTA {
     position: absolute;
-    top: 2500px;
+    top: 2200px;
     left: 1100px;
     width: 30%;
 }
@@ -47,6 +51,7 @@
   max-height: none;
   width: 180px; 
   top: 10px;
+  z-index: 2;
 }
 
 .imageGroup img[src*="GTASADisc.png"] {
@@ -54,13 +59,15 @@
   max-height: none;
   width: 180px; 
   top: 50px;
+  cursor: grab;
+  left: 160px;
 }
 
 .MonHALO {
-    position: absolute;
-    top: 2600px;
-    left: 400px;
-    width: 30%;
+  position: absolute;
+  top: 2600px;
+  left: 400px;
+  width: 40%;
 }
 
 .imageGroup img[src*="Halocover.png"] {
@@ -68,6 +75,7 @@
   max-height: none;
   width: 230px; 
   top: 10px;
+  z-index: 2;
 }
 
 .imageGroup img[src*="HaloDisc.png"] {
@@ -75,4 +83,572 @@
   max-height: none;
   width: 200px; 
   top: 60px;
+  left: 200px;
+  cursor: grab;
+}
+
+/* Adaptabilité width <=1910px */
+
+@media screen and (width <= 1910px){
+  .WindowsXP {
+    bottom: 104.43vw;
+    top: 800px;
+    height: 400vw;
+    width: 600vw;
+  }
+
+  .Raccourcis2 {
+    position: relative;
+    bottom: 10vw;
+    font-size: 2.5rem;
+  }
+
+  .MonSA2 {
+    position: absolute;
+    bottom: 114.58vw;
+    left: 20vw;
+    width: 40%;
+    height: 57vw;
+    z-index: 2;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: -15vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 23vw;
+ 
+}
+
+.MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: 20vw;
+    width: 45%;
+    height: 98vw;
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: -15vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 23.5vw;
+}
+
+.MonHALO {
+  position: absolute;
+  bottom: 285vw;
+  left: 22vw;
+  width: 40%;
+  height: 160vw;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 47.5vw; 
+  top: 155vw;
+  left: -21vw;
+}
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 165vw;
+  left: 21vw;
+  cursor: grab;
+}
+}
+
+/* Adaptabilité width <=1200px */
+
+@media screen and (width <= 1200px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 400vw;
+    width: 700vw;
+  }
+
+}
+
+/* Adaptabilité width <=1000px */
+
+@media screen and (width <= 1000px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 450vw;
+    width: 750vw;
+  }
+.MonSA2 { 
+    font-size: 13px;
+     position: absolute;
+    bottom: 114.58vw;
+    left: 12vw;
+    width: 55%;
+    height: 57vw;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: -7vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 32vw;
+ 
+}
+
+.MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: 6vw;
+    width: 65%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: -1vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 38.5vw;
+}
+}
+
+/* Adaptabilité width <=800px */
+
+@media screen and (width <= 800px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 500vw;
+    width: 800vw;
+  }
+
+  
+  .MonSA2 { 
+    font-size: 13px;
+     position: absolute;
+    bottom: 114.58vw;
+    left: 15vw;
+    width: 45%;
+    height: 57vw;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: -10vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 28vw;
+ 
+}
+
+.MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: 10vw;
+    width: 55%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: -5vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 33.5vw;
+}
+
+.MonHALO {
+  position: absolute;
+  bottom: 285vw;
+  left: 22vw;
+  width: 40%;
+  height: 170vw;
+  font-size: 13px;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 47.5vw; 
+  top: 155vw;
+  left: -21vw;
+}
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 165vw;
+  left: 21vw;
+  cursor: grab;
+}
+}
+
+/* Adaptabilité width <=700px */
+
+@media screen and (width <= 700px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 550vw;
+    width: 850vw;
+  }
+
+    .MonSA2 { 
+    font-size: 13px;
+     position: absolute;
+    bottom: 114.58vw;
+    left: 5vw;
+    width: 45%;
+    height: 57vw;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: 0vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 38vw;
+ 
+}
+
+.MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: 0vw;
+    width: 55%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: 5vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 42.5vw;
+}
+
+.MonHALO {
+  position: absolute;
+  bottom: 285vw;
+  left: 12vw;
+  width: 40%;
+  height: 170vw;
+  font-size: 13px;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 47.5vw; 
+  top: 155vw;
+  left: -11vw;
+}
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 165vw;
+  left: 31vw;
+  cursor: grab;
+}
+}
+
+/* Adaptabilité width <=600px */
+
+@media screen and (width <= 650px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 600vw;
+    width: 900vw;
+  }
+
+  .MonSA2 { 
+    font-size: 13px;
+     position: absolute;
+    bottom: 114.58vw;
+    left: -1vw;
+    width: 50%;
+    height: 57vw;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: 6vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 43vw;
+ 
+}
+
+  .MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: -13vw;
+    width: 60%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: 19vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 57.5vw;
+}
+.MonHALO {
+  position: absolute;
+  bottom: 285vw;
+  left: 5vw;
+  width: 40%;
+  height: 170vw;
+  font-size: 13px;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 47.5vw; 
+  top: 155vw;
+  left: -3vw;
+}
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 165vw;
+  left: 40vw;
+  cursor: grab;
+}
+}
+
+/* Adaptabilité width <=570px */
+
+@media screen and (width <= 570px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 650vw;
+    width: 950vw;
+  }
+
+      .MonSA2 { 
+    font-size: 13px;
+     position: absolute;
+    bottom: 114.58vw;
+    left: -18vw;
+    width: 60%;
+    height: 57vw;
+}
+
+.imageGroup img[src*="SA2Cover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40.42vw; 
+  top: 50vw;
+  left: 24vw;
+}
+
+.imageGroup img[src*="SA2Disc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 32.375vw; 
+  top: 53.52vw;
+  cursor: grab;
+  z-index: -1;
+  left: 60vw;
+ 
+}
+
+  .MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: -23vw;
+    width: 65%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: 29vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 67.5vw;
+}
+
+.MonHALO {
+  position: absolute;
+  bottom: 285vw;
+  left: 1vw;
+  width: 40%;
+  height: 170vw;
+  font-size: 13px;
+}
+
+.imageGroup img[src*="Halocover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 47.5vw; 
+  top: 155vw;
+  left: 2vw;
+}
+.imageGroup img[src*="HaloDisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 165vw;
+  left: 45vw;
+  cursor: grab;
+}
+}
+
+/* Adaptabilité width <=510px */
+
+@media screen and (width <= 510px){
+  .WindowsXP {
+    top: 104.43vw;
+    height: 700vw;
+    width: 1000vw;
+  }
+
+    .MonGTA {
+    position: absolute;
+    top: 2500px;
+    left: -33vw;
+    width: 70%;
+    height: 98vw;
+    font-size: 13px;
+    
+}
+
+.imageGroup img[src*="GTASACover.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 85vw;
+  left: 39vw;
+}
+
+.imageGroup img[src*="GTASADisc.png"] {
+  max-width: none;
+  max-height: none;
+  width: 40vw; 
+  top: 94vw;
+  cursor: grab;
+  left: 77.5vw;
+}
 }

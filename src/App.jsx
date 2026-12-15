@@ -18,9 +18,12 @@ export default function App() {
         </nav>
     </header>
 
+    <div className="Gros"></div>
+
     <h1>Bienvenue au musée des musiques et des sons iconiques des jeux vidéos</h1>
 
-    
+    <div className="Gros"></div>
+
     <div className="sectionRetro">
 
       <h3 id="Raccourcis1" className="Raccourcis1">Jeux vidéo des années 1980 et 1990</h3>
@@ -38,7 +41,7 @@ export default function App() {
       <img className='WindowsXP' src='img/windowsXP.png'/>
       <h3 id="Raccourcis2" className="Raccourcis2">Jeux vidéo des années 2000 et 2010</h3>
     
-      <MonMahmoud className="MonSA2" image="SA2Cover.png" titre="Escape From The City" image2="SA2Disc.png" description="Musique iconic du premier niveau de Sonic Adventure 2"/>
+      <MonMahmoud className="MonSA2" image="SA2Cover.png" titre="Escape From The City" image2="SA2Disc.png" description="Musique iconique du premier niveau de Sonic Adventure 2"/>
       <MonMahmoud className="MonGTA" image="GTASACover.png" titre="Theme from San Andreas" image2="GTASADisc.png" description="Musique emblématique du jeu Grand Theft Auto San Andreas"/>
       <MonMahmoud className="MonHALO" image="Halocover.png" titre="Halo" image2="HaloDisc.png" description="Musique emblématique du menu principal du jeu Halo: Combat Evolved"/>
     </div>   
