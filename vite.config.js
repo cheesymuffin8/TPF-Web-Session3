@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/tpf-web-session3/',
+  base: '/TPF-Web-Session3/',
   plugins: [react()],
 })
