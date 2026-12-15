@@ -4,37 +4,6 @@
     --text-color: rgb(201, 200, 255);
 }
 
-.modernCard_desc {
-    font-family: "Text Me One", sans-serif;
-    font-size: 1em;
-    text-wrap: break-word;
-    font-weight: bold;
-    color: var(--text-color);
-    text-shadow: 0px 0px 5px rgb(178, 169, 255);
-}
-
-.modernCard_title {
-    font-family: "Text Me One", sans-serif;
-    font-size: 2em;
-    color: var(--text-color);
-    text-shadow: 0px 0px 5px rgb(178, 169, 255);
-}
-
-#Raccourcis3 {
-    position: absolute;
-    top: 20px;
-    left: 50px;
-    font-family: "Text Me One", sans-serif;
-    font-size: 2.5em;
-    text-align: center;
-    color: var(--text-color);
-    text-shadow: 0px 0px 15px rgb(124, 110, 255);
-    background-color: rgba(63, 162, 255, 0.25);
-    backdrop-filter: blur(0.15vw);
-    padding: 10px;
-    border-radius: 0.3vw;
-}
-
 @property --bg-x {
     syntax: "<length>";
     inherits: false;
@@ -60,10 +29,9 @@
 }
 
 .SectionModerne {
-    position: absolute;
-    top: 2975px;
+    position: relative;
+    isolation: isolate;
     width: 100%;
-    z-index: -100;
     height: 1300px;
     background-image: url(img/GridSquareBG_Dark.jpg);
     background-size: 30px 30px;
@@ -74,6 +42,38 @@
     font-family: "Courier New", Courier, monospace;
 }
 
+.modernCard_desc {
+    font-family: "Text Me One", sans-serif;
+    font-size: 1em;
+    text-wrap: break-word;
+    font-weight: bold;
+    color: var(--text-color);
+    text-shadow: 0px 0px 5px rgb(178, 169, 255);
+}
+
+.modernCard_title {
+    font-family: "Text Me One", sans-serif;
+    font-size: 2em;
+    color: var(--text-color);
+    text-shadow: 0px 0px 5px rgb(178, 169, 255);
+}
+
+#Raccourcis3 {
+    position: relative;
+    top: 20px;
+    left: 50px;
+    font-family: "Text Me One", sans-serif;
+    font-size: calc(20px + 1.5vw);
+    text-align: lef;
+    color: var(--text-color);
+    text-shadow: 0px 0px 15px rgb(124, 110, 255);
+    background-color: rgba(63, 162, 255, 0.25);
+    backdrop-filter: blur(0.15vw);
+    padding: 10px;
+    border-radius: 0.3vw;
+    width: fit-content;
+}
+
 .BackgroundColorFilter {
     position: absolute;
     width: 100%;
@@ -81,6 +81,7 @@
     max-width: 100%;
     max-height: 100%;
     mix-blend-mode: color;
+    pointer-events: none;
 }
 
 .modernCard_images {
@@ -126,16 +127,40 @@
     width: fit-content;
 }
 
-.EternalCard {
-    position: absolute;
-    top: 1000px;
-    left: 75%;
-    width: fit-content;
-}
-
 .UndertaleCard {
     position: absolute;
     top: 550px;
     left: 40%;
     width: fit-content;
+}
+
+.EternalCard {
+    position: absolute;
+    top: 1000px;
+    right: 0%;
+    width: fit-content;
+}
+
+@media screen and (width <= 700px){
+    .SectionModerne {
+        justify-content: center;
+    }
+
+    #Raccourcis3 {
+        left: 0%;
+    }
+}
+
+@media screen and (width <= 500px){
+    .Portal2Card {
+        left: 10%;
+    }
+
+    .UndertaleCard {
+        left: 10%;
+    }
+
+    .EternalCard {
+        left: 10%;
+    }
 }

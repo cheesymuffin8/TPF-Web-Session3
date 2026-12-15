@@ -46,13 +46,13 @@ const MahmoudRef = useRef(null);
         });
     }
 
-     
+
     useEffect(() => {
         const contexte = gsap.context(() => {
             Draggable.create(".imageCache",{ 
                 type:"x,y",
                 
-                 onRelease() {
+                onRelease() {
                 gsap.to(".imageCache", {
                     x: 0, 
                     y: 0,

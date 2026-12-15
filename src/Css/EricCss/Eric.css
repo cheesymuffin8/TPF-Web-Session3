@@ -32,6 +32,10 @@
   color: black;
 }
 
+.monPacMan{
+  margin-bottom: 100px;
+}
+
 /* Distance entre chaque composant */
 
 .imageGroup{
