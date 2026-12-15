@@ -15,7 +15,7 @@ export default function App() {
         <nav>
           <a href="#Raccourcis1">Années 1980 et 1990</a>
           <a href="#Raccourcis2">Années 2000 et 2010</a>
-          <a href="#Raccourcis3">Années 2020 à aujourd'hui</a>
+          <a href="#Raccourcis3">Années 2010 à aujourd'hui</a>
         </nav>
     </header>
 
