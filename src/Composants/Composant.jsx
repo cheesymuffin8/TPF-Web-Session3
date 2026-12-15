@@ -3,6 +3,8 @@ import { gsap } from "gsap";
 import {ScrollTrigger} from "gsap/ScrollTrigger";
 import { playTrack } from "../playAudio";
 
+// Java de Eric
+
 gsap.registerPlugin(ScrollTrigger);
 
 export default function MonComposant(props) {
