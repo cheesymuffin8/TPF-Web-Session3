@@ -8,9 +8,11 @@ gsap.registerPlugin(ScrollTrigger);
 export default function ModernMusicCard(props) {
     const cardRef = useRef(null);
     
+    // Affiche la clé USB et la boîte d'infos
     function showDetails(event) {
         const modernCard = event.currentTarget.closest(".ModernMusicCard");
 
+        // La clé USB sort sur le côté
         gsap.to(modernCard.querySelector(".modernCard_usb"), {
             opacity: 1,
             x: 25,
@@ -18,6 +20,7 @@ export default function ModernMusicCard(props) {
             overwrite: true,
         });
 
+        // La boîte d'infos descend en fondu
         gsap.fromTo(modernCard.querySelector(".modernCard_info"), {
             autoAlpha: 0,
             y: -50
@@ -30,7 +33,8 @@ export default function ModernMusicCard(props) {
         });
 
     }
-
+    
+    // Cache la clé USB et la boîte d'infos, avec un petit délai
     function hideDetails(event){
         const modernCard = event.currentTarget.closest(".ModernMusicCard");
 
@@ -50,7 +54,8 @@ export default function ModernMusicCard(props) {
             overwrite: true,
         });
     }
-    
+
+    // Animation d'apparition de la carte quand on scroll jusqu'à elle
     useEffect(() => {
         const contexte = gsap.context(() => {
             gsap.fromTo(cardRef.current,
@@ -73,6 +78,7 @@ export default function ModernMusicCard(props) {
             );
         }, cardRef);
 
+        // Nettoie les animations quand le composant est retiré
         return () => contexte.revert();
     }, []);
 

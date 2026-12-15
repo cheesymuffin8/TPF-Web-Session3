@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Shippori+Antique&family=Text+Me+One&display=swap');
 
+/* variables */
+
 :root {
     --text-color: rgb(201, 200, 255);
 }
+
+/* Animation du background qui bouge vers le bas de façon continue et alterne de gauche a droite avec un easing in out. */
 
 @property --bg-x {
     syntax: "<length>";
@@ -42,6 +46,7 @@
     font-family: "Courier New", Courier, monospace;
 }
 
+/* Section principale avec la grille animée */
 .modernCard_desc {
     font-family: "Text Me One", sans-serif;
     font-size: 1em;
@@ -51,6 +56,7 @@
     text-shadow: 0px 0px 5px rgb(178, 169, 255);
 }
 
+/* Textes des cartes */
 .modernCard_title {
     font-family: "Text Me One", sans-serif;
     font-size: 2em;
@@ -58,6 +64,7 @@
     text-shadow: 0px 0px 5px rgb(178, 169, 255);
 }
 
+/* Titre de la section */
 #Raccourcis3 {
     position: relative;
     top: 20px;
@@ -74,6 +81,7 @@
     width: fit-content;
 }
 
+/* Calque de teinte par-dessus le fond */
 .BackgroundColorFilter {
     position: absolute;
     width: 100%;
@@ -84,6 +92,7 @@
     pointer-events: none;
 }
 
+/* Images des cartes */
 .modernCard_images {
     position: relative;
     width: fit-content;
@@ -101,6 +110,7 @@
     z-index: 1;
 }
 
+/* La clé USB est cachée derrière l'image */
 .modernCard_images .modernCard_usb {
     position: absolute;
     top: 0;
@@ -110,6 +120,7 @@
     transform: translateX(-100px);
 }
 
+/* Boîte d'infos, cachée par défaut */
 .modernCard_info {
     width: fit-content;
     margin: 5px;
@@ -120,6 +131,7 @@
     visibility: hidden;
 }
 
+/* Position de chaque carte */
 .Portal2Card {
     position: absolute;
     top: 150px;
@@ -141,6 +153,7 @@
     width: fit-content;
 }
 
+/* Changement dynamique du layout de la page pour rentrer dans différentes résolutions. */
 @media screen and (width <= 700px){
     .SectionModerne {
         justify-content: center;
