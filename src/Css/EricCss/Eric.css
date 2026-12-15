@@ -50,6 +50,7 @@ img{
 
   max-height: 150px;
   min-height: 10px;
+  cursor: pointer;
 }
 
 .imageCache{
